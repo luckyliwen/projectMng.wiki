@@ -6,14 +6,18 @@
 4. Deploy the project to HCP 
 
 ## How to deploy UI5 application
+1. Get source code from [https://github.com/luckyliwen/projectui5](https://github.com/luckyliwen/projectui5)
+2. Create a ZIP file which contain all the files
+2. Create a HTML5 application by import the zip file
+
 
 ## How to configure the destination (As UI5 application need access the OData service exposed by Java)
-5. Create a HTTP destination like following setting
-      Name:  projectodata
-      Type: HTTP
-      URL:  https://projectmngxxxtrial.hanatrial.ondemand.com/projectMng  (Here is the URL for you deployed Java application)
-      Proxy Type: Internet
-      Authentication: AppToAppSSO
+Create a HTTP destination like following setting
+*  Name:  projectodata
+*       Type: HTTP
+*       URL:  https://projectmngxxxtrial.hanatrial.ondemand.com/projectMng  (Here is the URL for you deployed Java application)
+*       Proxy Type: Internet
+*       Authentication: AppToAppSSO
 
 
 # How to display Chinese character
