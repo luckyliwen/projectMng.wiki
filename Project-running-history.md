@@ -1,0 +1,1 @@
+2019/06/28 HR report the old system can't work any more. The reason is DB connection failed.
